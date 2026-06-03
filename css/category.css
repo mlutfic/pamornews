@@ -1,0 +1,63 @@
+/* ===========================================================
+   PAMORNEWS — Category page styles
+   =========================================================== */
+
+.cat-banner {
+  background: linear-gradient(155deg, var(--navy) 0%, var(--navy-2) 100%);
+  color: #fff; position: relative; overflow: hidden;
+  border-bottom: 4px solid var(--brand);
+}
+.cat-banner::before {
+  content: ""; position: absolute; right: -60px; top: -80px;
+  width: 320px; height: 320px; border-radius: 50%;
+  background: radial-gradient(circle, color-mix(in oklab, var(--brand), transparent 55%), transparent 70%);
+}
+.cat-banner .wrap { position: relative; padding: 38px 24px 34px; }
+.cat-eyebrow { font-family: var(--sans); font-size: 12px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: #8fd0f0; display: flex; align-items: center; gap: 9px; }
+.cat-eyebrow .crumbs-a { color: #8fd0f0; }
+.cat-eyebrow .crumbs-a:hover { color: #fff; }
+.cat-banner h1 { font-family: var(--serif); font-size: 46px; font-weight: 700; color: #fff; margin-top: 12px; letter-spacing: -.02em; }
+.cat-banner p { font-family: var(--sans); font-size: 15.5px; color: #c4d2dd; margin-top: 12px; max-width: 60ch; line-height: 1.6; }
+.cat-banner .cat-stat { display: flex; align-items: center; gap: 22px; margin-top: 20px; }
+.cat-banner .cat-stat .st { display: flex; align-items: baseline; gap: 7px; }
+.cat-banner .cat-stat b { font-family: var(--serif); font-size: 24px; font-weight: 700; color: #fff; }
+.cat-banner .cat-stat span { font-family: var(--sans); font-size: 12.5px; color: #9fb2c2; }
+
+.cat-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; margin: 26px 0 22px; }
+.cat-toolbar .seg { display: flex; gap: 3px; background: var(--paper); border: 1px solid var(--line); border-radius: 8px; padding: 4px; }
+.cat-toolbar .seg button { font-family: var(--sans); font-size: 13px; font-weight: 700; padding: 8px 15px; border-radius: 5px; color: var(--ink-3); }
+.cat-toolbar .seg button.active { background: var(--brand); color: #fff; }
+.cat-toolbar .count { font-family: var(--sans); font-size: 13px; color: var(--ink-3); font-weight: 600; }
+
+.cat-layout { display: grid; grid-template-columns: minmax(0,1fr) 320px; gap: 44px; align-items: start; }
+
+.cat-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--gap); }
+.cat-grid .card h3 { font-size: 18px; }
+
+/* a wide lead row for first item */
+.cat-lead { grid-column: 1 / -1; display: grid; grid-template-columns: 1.3fr 1fr; gap: var(--gap); margin-bottom: 4px; }
+.cat-lead .feat-main { min-height: 320px; }
+
+.cat-aside { display: flex; flex-direction: column; gap: 30px; position: sticky; top: 64px; }
+
+/* loker board */
+.loker-board { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--gap); }
+.loker-board .job { padding: 20px 22px; }
+
+.cat-pager { display: flex; justify-content: center; margin-top: 34px; }
+
+@media (max-width: 1080px) {
+  .cat-layout { grid-template-columns: 1fr; gap: 34px; }
+  .cat-aside { position: static; flex-direction: row; flex-wrap: wrap; }
+  .cat-aside > * { flex: 1; min-width: 280px; }
+  .cat-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 720px) {
+  .cat-banner h1 { font-size: 34px; }
+  .cat-lead { grid-template-columns: 1fr; }
+  .loker-board { grid-template-columns: 1fr; }
+}
+@media (max-width: 560px) {
+  .cat-grid { grid-template-columns: 1fr; }
+  .cat-aside > * { min-width: 100%; }
+}

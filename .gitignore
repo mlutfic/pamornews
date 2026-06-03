@@ -1,0 +1,5 @@
+screenshots/
+tweaks-*.jsx
+
+.DS_Store
+Thumbs.db

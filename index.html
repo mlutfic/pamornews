@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Pamornews — Jendela Dunia</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600;6..72,700;6..72,800&family=Libre+Franklin:wght@400;500;600;700;800;900&family=Lora:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+<!-- ===================== UTILITY BAR ===================== -->
+<div class="utility">
+  <div class="wrap">
+    <div class="u-left">
+      <span class="u-date" id="todayDate">Rabu, 3 Juni 2026</span>
+      <span class="u-loc">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        Sulawesi · 31°C Cerah
+      </span>
+    </div>
+    <div class="u-right">
+      <a class="u-link hide-sm" href="#">Pedoman Media Siber</a>
+      <a class="u-link hide-sm" href="#">Redaksi</a>
+      <a class="u-link" href="#">Info Iklan</a>
+      <div class="u-socials">
+        <a href="#" aria-label="Facebook"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M14 9h3V6h-3c-1.7 0-3 1.3-3 3v2H8v3h3v7h3v-7h2.5l.5-3H14V9z"/></svg></a>
+        <a href="#" aria-label="Instagram"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+        <a href="#" aria-label="X"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18 3h3l-7 8 8 10h-6l-5-6-5 6H3l8-9L3 3h6l4 5 5-5z"/></svg></a>
+        <a href="#" aria-label="YouTube"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M22 8.5a3 3 0 00-2-2C18 6 12 6 12 6s-6 0-8 .5a3 3 0 00-2 2C2 10 2 12 2 12s0 2 .5 3.5a3 3 0 002 2C6 18 12 18 12 18s6 0 8-.5a3 3 0 002-2C22 14 22 12 22 12s0-2-.5-3.5zM10 15V9l5 3-5 3z"/></svg></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===================== MASTHEAD ===================== -->
+<header class="masthead">
+  <div class="wrap">
+    <a class="brand" href="#" aria-label="Pamornews beranda">
+      <span class="brand-mark"><span>P</span></span>
+      <span>
+        <span class="brand-name">Pamor<b>news</b></span>
+        <span class="brand-tag">Jendela Dunia</span>
+      </span>
+    </a>
+    <div class="ad-leader">
+      <div>
+        <div class="ad-label">Ruang Iklan · 728 × 90</div>
+        <div class="ad-sub">Tampil di halaman utama. Hubungi <strong>iklan@pamornews.com</strong></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ===================== PRIMARY NAV ===================== -->
+<nav class="nav" id="nav">
+  <div class="wrap">
+    <a class="nav-mini" href="#" aria-label="Pamornews">
+      <span class="brand-mark"><span>P</span></span>
+      <b>Pamornews</b>
+    </a>
+    <button class="nav-burger" id="burger" aria-label="Menu">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <div class="nav-links">
+      <a href="index.html" class="active">Home</a>
+      <a href="category.html?cat=terkini" class="is-hot">Terkini</a>
+      <a href="category.html?cat=bisnis">Bisnis</a>
+      <a href="category.html?cat=industri">Industri</a>
+      <a href="category.html?cat=properti">Properti</a>
+      <a href="category.html?cat=health">Health</a>
+      <a href="category.html?cat=loker">Loker</a>
+      <a href="category.html?cat=daerah">Daerah</a>
+    </div>
+    <div class="nav-tools">
+      <button class="nt" id="openSearch" aria-label="Cari">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4-4"/></svg>
+      </button>
+      <button class="nt" id="themeToggle" aria-label="Mode gelap">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- ===================== TICKER ===================== -->
+<div class="ticker">
+  <div class="ticker-label"><span class="blink"></span> Terkini</div>
+  <div class="ticker-track-wrap">
+    <div class="ticker-track" id="ticker">
+      <!-- duplicated in JS for seamless loop -->
+    </div>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero">
+    <div class="hero-grid">
+      <article class="lead">
+        <img src="https://picsum.photos/seed/pamorlead/1000/680" alt="" loading="eager" />
+        <div class="lead-body">
+          <span class="cat-tag is-solid">Morowali</span>
+          <h2><a href="article.html">Polres Morowali Gelar Upacara Peringatan Hari Lahir Pancasila</a></h2>
+          <p class="dek">Dalam rangka memperingati Hari Lahir Pancasila Tahun 2026, Polres Morowali melaksanakan upacara yang berlangsung khidmat di lapangan apel mapolres.</p>
+          <div class="meta">
+            <span>Oleh Redaksi Pamornews</span><span class="dot"></span>
+            <span>Rabu, 3 Jun 2026 · 17:32 WIB</span>
+          </div>
+        </div>
+      </article>
+
+      <div class="hero-side">
+        <a class="side-card" href="article.html">
+          <span class="thumb"><img src="https://picsum.photos/seed/pamor2/300/240" alt="" /></span>
+          <span>
+            <span class="cat-tag">FKPPI · Luwu Utara</span>
+            <h3>Terpilih Aklamasi, Misnawati Djemmang Pimpin PC FKPPI Luwu Utara 2026–2031</h3>
+            <span class="meta">Selasa, 2 Jun · 16:57 WIB</span>
+          </span>
+        </a>
+        <a class="side-card" href="article.html">
+          <span class="thumb"><img src="https://picsum.photos/seed/pamor3/300/240" alt="" /></span>
+          <span>
+            <span class="cat-tag">Olahraga · Lutra</span>
+            <h3>Kadisporapar Lutra Buka Turnamen Bola Voli Putri di Desa Lampuawa</h3>
+            <span class="meta">Senin, 1 Jun · 16:33 WIB</span>
+          </span>
+        </a>
+        <a class="side-card" href="article.html">
+          <span class="thumb"><img src="https://picsum.photos/seed/pamor4/300/240" alt="" /></span>
+          <span>
+            <span class="cat-tag">Pendidikan · Morowali</span>
+            <h3>Beasiswa Pemda Morowali 2026 Masuk Tahap Verifikasi, Pendaftaran Masih Dibuka</h3>
+            <span class="meta">Minggu, 31 Mei · 17:20 WIB</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== LATEST + SIDEBAR ===================== -->
+  <div class="layout sec">
+    <div>
+      <div class="sec-head">
+        <h2 class="sec-title is-live">Berita Terkini</h2>
+        <a class="sec-more" href="category.html?cat=terkini">Indeks Berita
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+
+      <div id="feed">
+        <article class="story">
+          <a class="thumb" href="article.html"><img src="https://picsum.photos/seed/pamorf1/520/360" alt="" /></a>
+          <div class="st-body">
+            <span class="cat-tag">Kota Palopo</span>
+            <h3><a href="article.html">Tanggapan Asisten II Pemkot Palopo Terhadap Catatan Kritis DPRD Terkait Kemendagri Award 2026</a></h3>
+            <p class="dek">Menanggapi pernyataan Wakil Ketua DPRD Kota Palopo mengenai indikator penilaian, Pemkot memberikan klarifikasi resmi terkait proses penjurian.</p>
+            <div class="meta"><span>Palopo</span><span class="dot"></span><span>31 Mei 2026 · 15:47 WIB</span><span class="dot"></span><span>4 mnt baca</span></div>
+          </div>
+        </article>
+
+        <article class="story">
+          <a class="thumb" href="article.html"><img src="https://picsum.photos/seed/pamorf2/520/360" alt="" /></a>
+          <div class="st-body">
+            <span class="cat-tag">Luwu Utara</span>
+            <h3><a href="article.html">Sinergi Cegah Kekerasan dan TPPO, DP3AP2KB Luwu Utara Edukasi Forum Anak Al-Falah</a></h3>
+            <p class="dek">Dinas Pemberdayaan Perempuan dan Perlindungan Anak menggelar edukasi pencegahan kekerasan kepada forum anak tingkat madrasah.</p>
+            <div class="meta"><span>Luwu Utara</span><span class="dot"></span><span>31 Mei 2026 · 13:04 WIB</span><span class="dot"></span><span>3 mnt baca</span></div>
+          </div>
+        </article>
+
+        <article class="story">
+          <a class="thumb" href="article.html"><img src="https://picsum.photos/seed/pamorf3/520/360" alt="" /></a>
+          <div class="st-body">
+            <span class="cat-tag">Wisata · Lutra</span>
+            <h3><a href="article.html">H+2 Iduladha, Pengunjung Padati Wisata Permandian Air Panas Pincara Masamba</a></h3>
+            <p class="dek">Memasuki hari kedua pasca-Iduladha, objek daya tarik wisata Permandian Air Panas Pincara dipadati ribuan pengunjung dari berbagai daerah.</p>
+            <div class="meta"><span>Masamba</span><span class="dot"></span><span>31 Mei 2026 · 12:54 WIB</span><span class="dot"></span><span>2 mnt baca</span></div>
+          </div>
+        </article>
+
+        <article class="story">
+          <a class="thumb" href="article.html"><img src="https://picsum.photos/seed/pamorf4/520/360" alt="" /></a>
+          <div class="st-body">
+            <span class="cat-tag">Pendidikan</span>
+            <h3><a href="article.html">Ustaz Suparman Sosialisasi Program Pengabdian Masyarakat Melalui Kajian Keislaman di Masjid An-Nur</a></h3>
+            <p class="dek">Dosen Program Studi Ilmu Hukum Universitas Andi Djemma melaksanakan kajian sekaligus pengabdian masyarakat di lingkungan masjid.</p>
+            <div class="meta"><span>Luwu Utara</span><span class="dot"></span><span>31 Mei 2026 · 12:37 WIB</span><span class="dot"></span><span>3 mnt baca</span></div>
+          </div>
+        </article>
+
+        <article class="story">
+          <a class="thumb" href="article.html"><img src="https://picsum.photos/seed/pamorf5/520/360" alt="" /></a>
+          <div class="st-body">
+            <span class="cat-tag">Politik</span>
+            <h3><a href="article.html">Opu Lam Tawarkan Cetak Biru Forum Aspirasi Lintas Daerah untuk Pejuang DOB</a></h3>
+            <p class="dek">Sebuah kritik bernada taktis dan progresif terkait kelanjutan perjuangan Daerah Otonomi Baru disampaikan dalam forum lintas daerah.</p>
+            <div class="meta"><span>Palopo</span><span class="dot"></span><span>30 Mei 2026 · 18:47 WIB</span><span class="dot"></span><span>5 mnt baca</span></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="loadmore">
+        <button class="btn ghost" id="loadMore">Muat Lebih Banyak
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- SIDEBAR -->
+    <aside class="aside">
+      <div class="panel">
+        <div class="panel-head">
+          <h4>Terpopuler</h4>
+          <div class="tabs" id="popTabs">
+            <button class="active" data-tab="hari">Hari ini</button>
+            <button data-tab="pekan">Pekan ini</button>
+          </div>
+        </div>
+        <div class="poplist" id="popList"></div>
+      </div>
+
+      <div class="ad-rect">
+        <div>
+          <div class="ad-label">Ruang Iklan · 300 × 300</div>
+          <div class="big">Pasang Iklan Anda di Sini</div>
+          <div class="small">Jangkau pembaca setia Pamornews di seluruh Sulawesi.</div>
+          <div class="cta">Lihat Paket Iklan →</div>
+        </div>
+      </div>
+
+      <div class="newsletter">
+        <h4>Jendela Dunia, ke Inbox Anda</h4>
+        <p>Ringkasan berita pilihan setiap pagi. Gratis, tanpa spam.</p>
+        <form onsubmit="return false">
+          <input type="email" placeholder="Alamat email Anda" />
+          <button type="submit">Langganan</button>
+        </form>
+      </div>
+    </aside>
+  </div>
+
+  <!-- ===================== BISNIS BLOCK ===================== -->
+  <section class="sec">
+    <div class="sec-head">
+      <h2 class="sec-title">Bisnis &amp; Industri</h2>
+      <a class="sec-more" href="category.html?cat=bisnis">Selengkapnya
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+    <div class="feat-split">
+      <a class="feat-main" href="article.html">
+        <img src="https://picsum.photos/seed/pamorbiz/900/600" alt="" />
+        <div class="fm-body">
+          <span class="cat-tag is-solid">Bisnis</span>
+          <h3>Sentra Produksi Sagu Kering Murni di KIPA Palopo Mulai Beroperasi Penuh</h3>
+          <div class="meta">5 Jul 2026 · 21:06 WIB · Ekonomi Daerah</div>
+        </div>
+      </a>
+      <div class="feat-list">
+        <a class="feat-row" href="article.html">
+          <span class="thumb"><img src="https://picsum.photos/seed/pamorb1/200/160" alt="" /></span>
+          <span><h4>Cek Harga Properti IKN Terbaru, Investor Mulai Berdatangan</h4><span class="meta">Properti · 2 Jun</span></span>
+        </a>
+        <a class="feat-row" href="article.html">
+          <span class="thumb"><img src="https://picsum.photos/seed/pamorb2/200/160" alt="" /></span>
+          <span><h4>Hilirisasi Nikel Morowali Dorong Pertumbuhan UMKM Lokal</h4><span class="meta">Industri · 1 Jun</span></span>
+        </a>
+        <a class="feat-row" href="article.html">
+          <span class="thumb"><img src="https://picsum.photos/seed/pamorb3/200/160" alt="" /></span>
+          <span><h4>Pelaku UMKM Luwu Raya Manfaatkan Digitalisasi Pembayaran</h4><span class="meta">Bisnis · 31 Mei</span></span>
+        </a>
+        <a class="feat-row" href="article.html">
+          <span class="thumb"><img src="https://picsum.photos/seed/pamorb4/200/160" alt="" /></span>
+          <span><h4>Ekspor Komoditas Pertanian Sulsel Naik 12% Sepanjang 2026</h4><span class="meta">Ekonomi · 30 Mei</span></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== DAERAH GRID ===================== -->
+  <section class="sec">
+    <div class="sec-head">
+      <h2 class="sec-title">Kabar Daerah</h2>
+      <a class="sec-more" href="category.html?cat=daerah">Semua Daerah
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+    <div class="catblock-grid">
+      <a class="card" href="article.html">
+        <span class="thumb"><span class="cat-tag is-solid">Luwu</span><img src="https://picsum.photos/seed/pamord1/500/320" alt="" /></span>
+        <span class="c-body"><h3>Dugaan “Penyelamatan Jabatan” Kadis Perikanan Luwu Mencuat, BKPSDM Buka Suara</h3><span class="meta">30 Mei · 11:19 WIB</span></span>
+      </a>
+      <a class="card" href="article.html">
+        <span class="thumb"><span class="cat-tag is-solid">Palopo</span><img src="https://picsum.photos/seed/pamord2/500/320" alt="" /></span>
+        <span class="c-body"><h3>Pemkot Palopo Percepat Penataan Kawasan Wisata Pantai Labombo</h3><span class="meta">29 Mei · 09:40 WIB</span></span>
+      </a>
+      <a class="card" href="article.html">
+        <span class="thumb"><span class="cat-tag is-solid">Morowali</span><img src="https://picsum.photos/seed/pamord3/500/320" alt="" /></span>
+        <span class="c-body"><h3>Pemda Morowali Resmikan Puskesmas Baru di Kawasan Industri</h3><span class="meta">28 Mei · 14:12 WIB</span></span>
+      </a>
+      <a class="card" href="article.html">
+        <span class="thumb"><span class="cat-tag is-solid">Lutra</span><img src="https://picsum.photos/seed/pamord4/500/320" alt="" /></span>
+        <span class="c-body"><h3>Festival Budaya Rongkong Tarik Ribuan Wisatawan ke Luwu Utara</h3><span class="meta">27 Mei · 19:05 WIB</span></span>
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===================== VIDEO STRIP ===================== -->
+<section class="video-strip">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="sec-title">PamornTV</h2>
+      <a class="sec-more" href="#">Tonton Semua
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+    <div class="vid-grid">
+      <a class="vid lg" href="#">
+        <img src="https://picsum.photos/seed/pamorv1/800/700" alt="" />
+        <span class="play"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+        <span class="v-dur">12:04</span>
+        <span class="v-body"><span class="v-cat">Liputan Khusus</span><h4>Menyusuri Sentra Sagu Palopo: Dari Kebun ke Industri</h4></span>
+      </a>
+      <a class="vid" href="#">
+        <img src="https://picsum.photos/seed/pamorv2/500/400" alt="" />
+        <span class="play"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+        <span class="v-dur">03:18</span>
+        <span class="v-body"><span class="v-cat">Daerah</span><h4>Upacara Hari Lahir Pancasila di Morowali</h4></span>
+      </a>
+      <a class="vid" href="#">
+        <img src="https://picsum.photos/seed/pamorv3/500/400" alt="" />
+        <span class="play"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+        <span class="v-dur">05:46</span>
+        <span class="v-body"><span class="v-cat">Wisata</span><h4>Pesona Air Panas Pincara Masamba</h4></span>
+      </a>
+      <a class="vid" href="#">
+        <img src="https://picsum.photos/seed/pamorv4/500/400" alt="" />
+        <span class="play"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+        <span class="v-dur">08:22</span>
+        <span class="v-body"><span class="v-cat">Bisnis</span><h4>Geliat UMKM Digital di Luwu Raya</h4></span>
+      </a>
+      <a class="vid" href="#">
+        <img src="https://picsum.photos/seed/pamorv5/500/400" alt="" />
+        <span class="play"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+        <span class="v-dur">04:55</span>
+        <span class="v-body"><span class="v-cat">Olahraga</span><h4>Turnamen Voli Putri Lampuawa</h4></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== LOKER ===================== -->
+<section class="loker wrap">
+  <div class="sec-head">
+    <h2 class="sec-title">Loker Pilihan</h2>
+    <a class="sec-more" href="category.html?cat=loker">Semua Lowongan
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    </a>
+  </div>
+  <div class="loker-grid">
+    <a class="job" href="#">
+      <div class="job-top">
+        <span class="job-logo" style="background:#0c7a4d">IM</span>
+        <span><h4>Operator Produksi (Smelter)</h4><span class="company">PT Indonesia Morowali · Bahodopi</span></span>
+      </div>
+      <div class="job-tags"><span class="chip">Full-time</span><span class="chip">SMA/SMK</span><span class="chip">Shift</span></div>
+      <div class="job-foot"><span class="sal">Rp 4,8 – 6,2 jt</span><span class="apply">Lamar →</span></div>
+    </a>
+    <a class="job" href="#">
+      <div class="job-top">
+        <span class="job-logo" style="background:#047BC1">PN</span>
+        <span><h4>Jurnalis Daerah Luwu Raya</h4><span class="company">Pamornews · Palopo</span></span>
+      </div>
+      <div class="job-tags"><span class="chip">Full-time</span><span class="chip">S1</span><span class="chip">Lapangan</span></div>
+      <div class="job-foot"><span class="sal">Negosiasi</span><span class="apply">Lamar →</span></div>
+    </a>
+    <a class="job" href="#">
+      <div class="job-top">
+        <span class="job-logo" style="background:#b8260f">RS</span>
+        <span><h4>Perawat IGD</h4><span class="company">RSUD Sawerigading · Palopo</span></span>
+      </div>
+      <div class="job-tags"><span class="chip">Kontrak</span><span class="chip">D3/S1 Kep.</span><span class="chip">STR aktif</span></div>
+      <div class="job-foot"><span class="sal">Rp 3,5 – 4,5 jt</span><span class="apply">Lamar →</span></div>
+    </a>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="foot">
+  <div class="foot-cta">
+    <div class="wrap">
+      <div>
+        <h3>Ingin produk Anda dikenal seluruh Sulawesi?</h3>
+        <p>Pasang iklan, advertorial, atau liputan bersponsor bersama Pamornews.</p>
+      </div>
+      <a class="btn" href="#">Hubungi Tim Iklan
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="f-brand">
+        <span class="brand-name">Pamor<b>news</b></span>
+        <p class="f-about">Jendela Dunia. Portal berita independen yang menyajikan kabar terkini seputar Sulawesi — dari bisnis, industri, hingga kabar daerah.</p>
+        <div class="f-soc">
+          <a href="#" aria-label="Facebook"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M14 9h3V6h-3c-1.7 0-3 1.3-3 3v2H8v3h3v7h3v-7h2.5l.5-3H14V9z"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+          <a href="#" aria-label="X"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18 3h3l-7 8 8 10h-6l-5-6-5 6H3l8-9L3 3h6l4 5 5-5z"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M22 8.5a3 3 0 00-2-2C18 6 12 6 12 6s-6 0-8 .5a3 3 0 00-2 2C2 10 2 12 2 12s0 2 .5 3.5a3 3 0 002 2C6 18 12 18 12 18s6 0 8-.5a3 3 0 002-2C22 14 22 12 22 12s0-2-.5-3.5zM10 15V9l5 3-5 3z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h5>Kanal</h5>
+        <ul>
+          <li><a href="category.html?cat=bisnis">Bisnis</a></li>
+          <li><a href="category.html?cat=industri">Industri</a></li>
+          <li><a href="category.html?cat=properti">Properti</a></li>
+          <li><a href="category.html?cat=health">Health</a></li>
+          <li><a href="category.html?cat=loker">Loker</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Daerah</h5>
+        <ul>
+          <li><a href="category.html?cat=daerah">Morowali</a></li>
+          <li><a href="category.html?cat=daerah">Luwu Utara</a></li>
+          <li><a href="category.html?cat=daerah">Kota Palopo</a></li>
+          <li><a href="category.html?cat=daerah">Luwu</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Perusahaan</h5>
+        <ul>
+          <li><a href="#">Redaksi</a></li>
+          <li><a href="#">Pedoman Media Siber</a></li>
+          <li><a href="#">Info Iklan</a></li>
+          <li><a href="#">Hubungi Kami</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="foot-bar">
+    <div class="wrap">
+      <p>© 2026 www.pamornews.com — All Rights Reserved.</p>
+      <div class="fb-links">
+        <a href="#">Kebijakan Privasi</a>
+        <a href="#">Disclaimer</a>
+        <a href="#">Karier</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ===================== SEARCH OVERLAY ===================== -->
+<div class="search-ov" id="searchOv">
+  <div class="search-panel">
+    <div class="search-inner">
+      <div class="search-box">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4-4"/></svg>
+        <input type="text" id="searchInput" placeholder="Cari berita, daerah, atau topik…" />
+        <button class="search-close" id="closeSearch" aria-label="Tutup">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+      <div class="search-trend">
+        <span class="lbl">Sedang Ramai</span>
+        <div class="tags">
+          <a href="#">Hari Lahir Pancasila</a>
+          <a href="#">Beasiswa Morowali</a>
+          <a href="#">Harga Properti IKN</a>
+          <a href="#">Hilirisasi Nikel</a>
+          <a href="#">Loker Sulsel</a>
+          <a href="#">DPRD Palopo</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===================== MOBILE MENU ===================== -->
+<div class="mobile-menu" id="mobileMenu">
+  <div class="mm-scrim" id="mmScrim"></div>
+  <div class="mm-panel">
+    <div class="mm-head">
+      <b>Pamornews</b>
+      <button id="mmClose" aria-label="Tutup">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <nav class="mm-links">
+      <a href="index.html">Home</a>
+      <a href="category.html?cat=terkini">Terkini</a>
+      <a href="category.html?cat=bisnis">Bisnis</a>
+      <a href="category.html?cat=industri">Industri</a>
+      <a href="category.html?cat=properti">Properti</a>
+      <a href="category.html?cat=health">Health</a>
+      <a href="category.html?cat=loker">Loker</a>
+      <a href="category.html?cat=daerah">Daerah</a>
+    </nav>
+  </div>
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
